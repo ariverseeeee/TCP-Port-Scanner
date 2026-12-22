@@ -1,6 +1,7 @@
 import socket
 import ipaddress
 
+print("=====TCP PORT SCANNER=====")
 host = input("Enter target IP: ")
 
 try:
